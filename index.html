@@ -1,0 +1,1274 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="EXCLUSIVE Friseur-Salon in 1030 Wien. Herren, Damen & Nails. Termin anfragen und Preise ansehen." />
+  <title>EXCLUSIVE Friseur-Salon – 1030 Wien</title>
+
+  <style>
+    :root{
+      --bg:#0b0c10;
+      --surface:rgba(255,255,255,.06);
+      --surface2:rgba(255,255,255,.10);
+      --text:rgba(255,255,255,.92);
+      --muted:rgba(255,255,255,.70);
+      --border:rgba(255,255,255,.14);
+      --accent:#c7a76a;
+      --shadow:0 10px 30px rgba(0,0,0,.35);
+      --r:18px;
+      --r2:26px;
+      --max:1120px;
+    }
+
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", "Helvetica Neue", sans-serif;
+      color:var(--text);
+      background:
+        radial-gradient(1200px 700px at 20% 0%, rgba(199,167,106,.16), transparent 55%),
+        radial-gradient(1000px 700px at 90% 10%, rgba(255,255,255,.06), transparent 55%),
+        linear-gradient(180deg, #05060a, var(--bg));
+      line-height:1.5;
+    }
+
+    a{color:inherit;text-decoration:none}
+    a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible{
+      outline:3px solid rgba(199,167,106,.55);
+      outline-offset:2px;
+      border-radius:10px;
+    }
+
+    .container{width:min(var(--max), calc(100% - 48px)); margin:0 auto}
+
+    .pill{
+      display:inline-flex; gap:10px; align-items:center;
+      padding:8px 12px;
+      border:1px solid var(--border);
+      background:rgba(255,255,255,.03);
+      border-radius:999px;
+      color:var(--muted);
+      font-size:14px;
+    }
+    .dot{width:8px;height:8px;border-radius:999px;background:var(--accent);box-shadow:0 0 0 4px rgba(199,167,106,.15)}
+    .badge{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:6px 10px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.12);
+      background:rgba(0,0,0,.18);
+      color:var(--muted);
+      font-size:12px;
+    }
+
+    header{
+      position:sticky; top:0; z-index:20;
+      backdrop-filter:blur(10px);
+      background:rgba(5,6,10,.65);
+      border-bottom:1px solid rgba(255,255,255,.08);
+    }
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:650;letter-spacing:.2px}
+    .logo{
+      width:34px;height:34px;border-radius:12px;
+      background:linear-gradient(135deg, rgba(199,167,106,.95), rgba(255,255,255,.18));
+      box-shadow:var(--shadow);
+    }
+    nav ul{display:flex;gap:18px;list-style:none;padding:0;margin:0;align-items:center}
+    nav a{
+      color:var(--muted);
+      font-size:14px;
+      padding:10px 10px;
+      border-radius:12px;
+      transition:background .2s ease, color .2s ease;
+    }
+    nav a:hover{background:rgba(255,255,255,.06);color:var(--text)}
+    .cta{
+      display:inline-flex; align-items:center; justify-content:center; gap:10px;
+      padding:10px 14px; border-radius:14px;
+      border:1px solid rgba(199,167,106,.45);
+      background:linear-gradient(180deg, rgba(199,167,106,.22), rgba(199,167,106,.10));
+      box-shadow:0 10px 25px rgba(199,167,106,.10);
+      font-weight:600; font-size:14px;
+      transition:transform .15s ease, border-color .2s ease;
+    }
+    .cta:hover{transform:translateY(-1px);border-color:rgba(199,167,106,.70)}
+    .ghost{
+      display:inline-flex;align-items:center;justify-content:center;gap:10px;
+      padding:10px 14px;border-radius:14px;
+      border:1px solid var(--border);
+      background:rgba(255,255,255,.04);
+      font-weight:600;font-size:14px;
+      transition:transform .15s ease, background .2s ease;
+      cursor:pointer;
+    }
+
+    .cta{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+
+  padding:12px 18px;
+  border-radius:14px;
+
+  /* KNALLIGES GELB */
+  background: linear-gradient(
+    180deg,
+    #86711c,
+    #ffc401
+  );
+
+  color:#1a1a1a;                 /* dunkler Text für Kontrast */
+  font-weight:700;
+  font-size:15px;
+
+  border:1px solid #362900;
+
+  box-shadow:
+    0 10px 30px rgba(90, 94, 22, 0.45),
+    0 0 0 2px rgba(166, 166, 166, 0.25);
+
+  cursor:pointer;
+  transition:
+    transform .15s ease,
+    box-shadow .15s ease,
+    filter .15s ease;
+}
+
+.cta:hover{
+  transform: translateY(-2px);
+  filter: brightness(1.05);
+  box-shadow:
+    0 14px 38px rgba(68, 53, 0, 0.65),
+    0 0 0 3px rgba(31, 27, 15, 0.35);
+}
+
+.cta:active{
+  transform: translateY(0);
+  box-shadow:
+    0 8px 20px rgba(255,216,77,.4);
+}
+
+    .ghost:hover{background:rgba(255,255,255,.07);transform:translateY(-1px)}
+    .menu-btn{
+      display:none;
+      border:1px solid var(--border);
+      background:rgba(4, 4, 2, 0.04);
+      color:var(--text);
+      padding:10px 12px;
+      border-radius:14px;
+      cursor:pointer;
+    }
+
+
+
+    main{overflow:hidden}
+    .hero{padding:70px 0 40px}
+
+    /* Grundlayout Hero */
+    .hero-grid{
+      display:grid;
+      grid-template-columns:1.15fr .85fr;
+      gap:26px;
+      align-items:stretch;
+    }
+
+    .hero-card{
+      border:1px solid rgba(255,255,255,.10);
+      background:rgba(255,255,255,.03);
+      border-radius:var(--r2);
+      box-shadow:var(--shadow);
+      padding:34px;
+    }
+
+    .hero-title{
+      margin:14px 0 10px;
+      white-space: nowrap;          /* eine Zeile Desktop */
+      font-size: clamp(34px, 3.4vw, 52px);
+      line-height: 1.1;
+      letter-spacing: -0.4px;
+    }
+    .hero-title .accent{
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .lead{margin:0 0 18px;color:var(--muted);font-size:16px;max-width:60ch}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+    .meta-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+
+    /* HERO MEDIA (Bild rechts) */
+    .hero-media{
+      border:1px solid rgba(255,255,255,.10);
+      border-radius:var(--r2);
+      box-shadow:var(--shadow);
+      overflow:hidden;
+      position:relative;
+
+      background:
+        linear-gradient(180deg, rgba(5,6,10,.55), rgba(5,6,10,.35)),
+        url("https://i.pinimg.com/1200x/38/f1/e3/38f1e34c2b7ead76312ef69a9f4d8472.jpg");
+      background-size: cover;
+      background-position: center;  /* kannst du auf 40% center ändern */
+      background-repeat: no-repeat;
+
+      aspect-ratio: 4 / 3;
+    }
+
+    .hero-media::before{
+      content:"";
+      position:absolute;inset:0;
+      background:
+        linear-gradient(120deg, rgba(255,255,255,.10), transparent 35%),
+        radial-gradient(500px 300px at 80% 25%, rgba(255,255,255,.10), transparent 55%);
+      opacity:.9;pointer-events:none;
+    }
+    .hero-media .label{position:absolute;left:18px;top:18px}
+    .hero-media .stats{
+      position:absolute;left:18px;right:18px;bottom:18px;
+      display:grid;grid-template-columns:repeat(3,1fr);gap:12px;
+    }
+    .stat{
+      border:1px solid rgba(255,255,255,.12);
+      background:rgba(0,0,0,.18);
+      border-radius:16px;
+      padding:12px;
+      backdrop-filter:blur(8px);
+    }
+    .stat strong{display:block;font-size:16px}
+    .stat span{color:var(--muted);font-size:12px}
+
+    section{padding:56px 0}
+    .section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:18px}
+    h2{margin:0;font-size:clamp(22px,2.4vw,30px);letter-spacing:-0.3px}
+    .sub{margin:6px 0 0;color:var(--muted);max-width:70ch;font-size:14px}
+
+    .card{
+      border:1px solid rgba(255,255,255,.10);
+      background:rgba(255,255,255,.03);
+      border-radius:var(--r);
+      box-shadow:var(--shadow);
+      padding:22px;
+    }
+
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+
+    .note{color:var(--muted);font-size:13px;margin:10px 0 0}
+
+    /* ===== Preise (Anvisieren) ===== */
+    .price-list{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+    .price-list--aim{gap:8px}
+
+    .price-list--aim li{
+      position:relative;
+      display:grid;
+      grid-template-columns: 1fr auto;
+      gap:12px;
+      align-items:center;
+      padding:12px 14px 12px 34px;
+      border-radius:14px;
+
+      background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.03));
+      border:1px solid rgba(255,255,255,.10);
+
+      transition: transform .15s ease, border-color .15s ease, background .15s ease, box-shadow .15s ease,
+                  opacity .15s ease, filter .15s ease;
+    }
+
+    .price-list--aim li span{color: rgba(255,255,255,.78); font-size:14px; line-height:1.25;}
+    .price-list--aim li strong{
+      color: rgba(255,255,255,.95);
+      font-weight:750;
+      letter-spacing:.3px;
+      font-variant-numeric: tabular-nums;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    }
+
+    .price-list--aim li::before{
+      content:"";
+      width:10px;height:10px;border-radius:999px;
+      position:absolute;left:12px;top:50%;
+      transform:translateY(-50%);
+      background: rgba(199,167,106,0);
+      box-shadow: 0 0 0 0 rgba(199,167,106,0);
+      transition: background .15s ease, box-shadow .15s ease;
+    }
+
+    .price-list--aim li:nth-child(2n){
+      background: linear-gradient(180deg, rgba(255,255,255,.045), rgba(255,255,255,.025));
+    }
+
+    .price-list--aim li:hover{
+      transform: translateY(-1px);
+      border-color: rgba(199,167,106,.45);
+      box-shadow: 0 12px 26px rgba(0,0,0,.35), 0 0 0 3px rgba(199,167,106,.14);
+      background: linear-gradient(180deg, rgba(199,167,106,.14), rgba(255,255,255,.03));
+      opacity: 1;
+      filter: none;
+      z-index:2;
+    }
+    .price-list--aim li:hover::before{
+      background: rgba(199,167,106,.95);
+      box-shadow: 0 0 0 5px rgba(199,167,106,.16);
+    }
+
+    .price-list--aim:hover li{opacity:.45; filter: grayscale(.15);}
+    .price-list--aim:hover li:not(:hover){filter: grayscale(.2) blur(.3px);}
+    .price-list--aim li:hover{opacity:1; filter:none;}
+
+    /* ===== Galerie: ALLE Kacheln gleich groß ===== */
+    .gallery{
+      display:grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap:14px;
+    }
+
+    .gallery .g{
+      height:320px;
+      width:100%;
+      padding:0;
+      border:1px solid rgba(255,255,255,.10);
+      border-radius:18px;
+      overflow:hidden;
+      background: rgba(255,255,255,.03);
+      cursor:pointer;
+      position:relative;
+      transition: transform .18s ease, border-color .2s ease;
+    }
+    .gallery .g:hover{
+      transform: translateY(-2px);
+      border-color: rgba(199,167,106,.35);
+    }
+
+    .gallery .g img{
+      width:100%;
+      height:100%;
+      display:block;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    /* Lightbox */
+    .lightbox{position:fixed; inset:0; display:none; z-index:100;}
+    .lightbox[aria-hidden="false"]{display:block;}
+    .lightbox-backdrop{position:absolute; inset:0; background: rgba(0,0,0,.72); backdrop-filter: blur(8px);}
+    .lightbox-dialog{
+      position:relative;
+      width:min(980px, calc(100% - 32px));
+      margin:56px auto;
+      border:1px solid rgba(255,255,255,.16);
+      background: rgba(5,6,10,.88);
+      border-radius:18px;
+      box-shadow: 0 20px 60px rgba(0,0,0,.55);
+      overflow:hidden;
+    }
+    .lightbox-dialog img{
+      width:100%;
+      max-height:76vh;
+      object-fit:contain;
+      background: rgba(0,0,0,.35);
+      display:block;
+    }
+    .lightbox-close{
+      position:absolute; top:10px; right:10px;
+      width:42px;height:42px;border-radius:14px;
+      border:1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.06);
+      color: rgba(255,255,255,.9);
+      font-size:24px;
+      line-height:1;
+      cursor:pointer;
+    }
+    .lightbox-caption{padding:10px 14px 0; color: rgba(255,255,255,.72); font-size:13px;}
+    .lightbox-nav{display:flex; gap:10px; justify-content:space-between; padding:12px 14px 14px;}
+
+    /* Reviews */
+    .stars{letter-spacing:2px}
+    .review p{margin:10px 0 0;color:var(--muted);font-size:14px}
+    .review .who{margin-top:12px;color:var(--muted);font-size:12px}
+
+    /* Sterne in Bewertungen */
+    .review .stars{
+    color: #c7a76a;           /* dein Gold / dunkles Orange */
+    text-shadow: 0 0 6px rgba(199,167,106,.35);
+    }
+
+    /* Booking */
+    form{display:grid;gap:12px}
+    label{font-size:13px;color:var(--muted)}
+    input, select, textarea{
+      width:100%;
+      padding:12px 12px;
+      border-radius:14px;
+      border:1px solid rgba(255,255,255,.14);
+      background:rgba(0,0,0,.18);
+      color:var(--text);
+      font-size:14px;
+    }
+    textarea{min-height:110px;resize:vertical}
+    .form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .form-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:6px}
+
+    /* Contact */
+    .contact-list{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+    .contact-list li{
+      display:flex;justify-content:space-between;gap:10px;
+      padding:12px;border-radius:14px;
+      border:1px solid rgba(255,255,255,.10);
+      background:rgba(255,255,255,.03);
+      color:var(--muted);
+    }
+    .contact-list strong{color:var(--text);font-weight:650}
+
+    footer{
+      padding:30px 0;
+      border-top:1px solid rgba(255,255,255,.08);
+      color:var(--muted);
+      font-size:13px;
+    }
+    .footer-grid{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+    .footer-links{display:flex;gap:14px;flex-wrap:wrap}
+
+    .contact-link{
+  color: rgba(255,255,255,.92);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(199,167,106,.35);
+  padding-bottom: 1px;
+  transition: border-color .15s ease, color .15s ease;
+}
+.contact-link:hover{
+  color: #fff;
+  border-bottom-color: rgba(199,167,106,.75);
+}
+
+
+/* ===== Schnellkontakt: Instagram (nebeneinander) ===== */
+.contact-social{
+  margin-top: 20px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+/* Schnellkontakt – Instagram */
+.contact-social{
+  margin-top: 20px;
+  display: flex;
+}
+
+.contact-social a{
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+/* ICON = PINK */
+.contact-icon.instagram svg{
+  width: 30px;
+  height: 30px;
+  color: #e1306c; /* Instagram Pink */
+  transition: transform .2s ease, color .2s ease;
+}
+
+/* TEXT = WEISS */
+.social-label{
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: .3px;
+  color: rgba(255,255,255,.92);
+}
+
+/* Hover */
+.contact-social a:hover svg{
+  transform: translateY(-1px);
+  color: #f06292;
+}
+
+.contact-social a:hover .social-label{
+  color: #ffffff;
+}
+
+
+/* ICON */
+.contact-icon.instagram svg{
+  width: 30px;
+  height: 30px;
+  color: #e1306c;
+  transition: transform .2s ease, color .2s ease;
+}
+
+/* TEXT */
+.social-label{
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: .3px;
+}
+
+/* Hover – dezent & hochwertig */
+.contact-social a:hover svg{
+  transform: translateY(-1px);
+  color: #f06292;
+}
+
+.contact-social a:hover .social-label{
+  color: #f06292;
+}
+
+.hours{
+  display: inline-flex;
+  flex-direction: column;   /* Sa unter Mo–Fr */
+  gap: 4px;
+  text-align: right;        /* bleibt rechts sauber ausgerichtet */
+}
+
+.hours-time{
+  color: rgba(255,255,255,.78);
+  font-variant-numeric: tabular-nums;
+}
+
+    /* Cookie banner */
+    .cookie{
+      position:fixed;left:16px;right:16px;bottom:16px;z-index:50;
+      max-width:var(--max);margin:0 auto;
+      border:1px solid rgba(255,255,255,.12);
+      background:rgba(5,6,10,.75);
+      backdrop-filter:blur(10px);
+      border-radius:20px;
+      box-shadow:var(--shadow);
+      padding:14px;
+      display:none;
+    }
+    .cookie-inner{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+    .cookie p{margin:0;color:var(--muted);font-size:13px;max-width:75ch}
+    .cookie-actions{display:flex;gap:10px;flex-wrap:wrap}
+
+    /* ===== HERO: Desktop optisch "zentrierter" ===== */
+    @media (min-width: 400px){
+      .hero-grid{
+    width: 50%;                 /* NICHT schmaler machen */
+    margin: 0;                   /* kein extra Zentrieren */
+    grid-template-columns: 1.12fr .88fr;
+    gap: 15px;
+    position: relative;
+    left: 250px;   /* mehr nach links = größerer Minus-Wert */
+  }
+
+  .hero-media{
+    transform: none;
+      }
+    }
+
+    /* ===== Responsive ===== */
+    @media (max-width:980px){
+      .hero-grid{grid-template-columns:1fr}
+      .hero-title{white-space: normal; line-height: 1.15;}
+      .grid-3{grid-template-columns:1fr}
+      .grid-2{grid-template-columns:1fr}
+      .form-row{grid-template-columns:1fr}
+      nav ul{display:none}
+      .menu-btn{display:inline-flex}
+      nav[aria-expanded="true"] ul{
+        display:flex;
+        position:absolute;
+        left:24px; right:24px; top:62px;
+        flex-direction:column;
+        background:rgba(5,6,10,.92);
+        border:1px solid rgba(255,255,255,.10);
+        border-radius:18px;
+        padding:12px;
+        gap:6px;
+        box-shadow:var(--shadow);
+      }
+      nav[aria-expanded="true"] a{width:100%}
+      .gallery{grid-template-columns:1fr}
+      .gallery .g{height:260px}
+      .hero-media{aspect-ratio: 16 / 10;}
+      .hero-media{background-position: center top;}
+      .price-list--aim:hover li{opacity:1; filter:none;}
+    }
+
+    /* ===== Bewertungen Slider ===== */
+/* ===== Bewertungen Slider (immer 3 sichtbar) ===== */
+.reviews-slider{
+  position: relative;
+  display: grid;
+  grid-template-columns: 44px 1fr 44px;
+  align-items: center;
+  gap: 14px;
+}
+
+.reviews-viewport{
+  overflow: hidden; /* <— DAS ist der entscheidende Teil */
+}
+
+.reviews-track{
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;            /* Swipe */
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+.reviews-track::-webkit-scrollbar{ display:none; }
+
+/* genau 3 Karten im Viewport */
+.reviews-track .review{
+  flex: 0 0 calc((100% - 32px) / 3);
+}
+
+/* Pfeile */
+.slider-btn{
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,.18);
+  background: rgba(255,255,255,.06);
+  color: var(--accent);
+  font-size: 26px;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+}
+.slider-btn:hover{ background: rgba(199,167,106,.18); }
+
+/* Mobile: 1 Karte */
+@media (max-width: 980px){
+  .reviews-slider{ grid-template-columns: 44px 1fr 44px; }
+  .reviews-track .review{ flex: 0 0 100%; }
+}
+
+/* Google Maps */
+.map-embed{
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 18px;
+  overflow: hidden;
+  background: rgba(255,255,255,.03);
+  min-height: 220px;
+}
+
+.map-embed iframe{
+  width: 100%;
+  height: 320px;
+  border: 0;
+  display: block;
+}
+
+.contact-icon.instagram{
+  color: #c02559;   /* Instagram Pink */
+
+}
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <div style="font-size:14px;color:var(--muted);line-height:1;">EXCLUSIVE</div>
+          <div style="font-size:15px;line-height:1.1;">Friseur-Salon</div>
+        </div>
+      </div>
+
+      <nav id="nav" aria-label="Hauptnavigation" aria-expanded="false" style="position:relative;">
+        <button class="menu-btn" type="button" id="menuBtn" aria-controls="navLinks" aria-label="Menü öffnen">Menü</button>
+        <ul id="navLinks">
+          <li><a href="#preise">Preise</a></li>
+          <li><a href="#ueber-uns">Über uns</a></li>
+          <li><a href="#galerie">Galerie</a></li>
+          <li><a href="#bewertungen">Bewertungen</a></li>
+          <li><a href="#buchen" class="cta">Termin anfragen</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="start">
+      <div class="container hero-grid">
+        <div class="hero-card">
+          <div class="pill"><span class="dot" aria-hidden="true"></span>Modern • Elegant • Zeitlos</div>
+
+          <h1 class="hero-title">Dein Look – <span class="accent">exclusive</span> umgesetzt.</h1>
+
+          <p class="lead">
+            EXCLUSIVE Friseur-Salon in 1030 Wien: präzise Schnitte, saubere Technik und ein Ergebnis,
+            das im Alltag funktioniert – und trotzdem besonders aussieht.
+          </p>
+
+          <div class="hero-actions">
+            <a class="cta" href="#buchen">Termin anfragen</a>
+            <a class="ghost" href="#preise">Preise ansehen</a>
+            <a class="ghost" href="tel:+4319410095">Anrufen</a>
+          </div>
+
+          <div class="meta-row" aria-label="Kurzinfos">
+            <span class="badge">📍 Landstraßer Hauptstraße 114</span>
+            <span class="badge">☎️ 01 9410095</span>
+            <span class="badge">🕒 Mo–Fr 09:00–19:00</span>
+            <span class="badge">🕒 Sa 09:00–14:00</span>
+          </div>
+        </div>
+
+        <div class="hero-media" aria-label="Salonbild">
+          <div class="label pill"><span class="dot" aria-hidden="true"></span>Herren • Damen • Nails</div>
+          <div class="stats" aria-label="Highlights">
+            <div class="stat"><strong>Beratung</strong><span>ehrlich & typgerecht</span></div>
+            <div class="stat"><strong>Style</strong><span>clean & modern</span></div>
+            <div class="stat"><strong>Service</strong><span>freundlich & professionell</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PREISE -->
+    <section id="preise">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Preise</h2>
+            <p class="sub">
+              Herrenpreise sind aus deiner Preisliste übernommen. Damen & Nails: Beispielpreise (Platzhalter).
+            </p>
+          </div>
+          <a class="ghost" href="#buchen">Jetzt anfragen →</a>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <h3 style="margin:0 0 10px;">Herren (laut Preisliste)</h3>
+            <ul class="price-list price-list--aim">
+              <li><span>Pensionisten Preis</span><strong>17,-</strong></li>
+              <li><span>Haarschnitt</span><strong>20,-</strong></li>
+              <li><span>Haarschnitt / Muster-Einritzung</span><strong>20,-</strong></li>
+              <li><span>Haarschnitt / Waschen / Föhnen</span><strong>25,-</strong></li>
+              <li><span>Haare färben</span><strong>30,-</strong></li>
+              <li><span>Model Barfriseur</span><strong>12,-</strong></li>
+              <li><span>Barfriseur</span><strong>10,-</strong></li>
+              <li><span>Augenbrauen zupfen</span><strong>7,-</strong></li>
+              <li><span>Paket (Schnitt+Waschen+Föhnen+Rasur+Stylen + Ohren/Nase)</span><strong>38,-</strong></li>
+              <li><span>Waxing</span><strong>5,-</strong></li>
+              <li><span>Maske</span><strong>5,-</strong></li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3 style="margin:0 0 10px;">Damen (Beispielpreise)</h3>
+            <ul class="price-list price-list--aim">
+              <li><span>Waschen / Schneiden / Föhnen (kurz)</span><strong>45,-</strong></li>
+              <li><span>Waschen / Schneiden / Föhnen (mittel)</span><strong>55,-</strong></li>
+              <li><span>Waschen / Schneiden / Föhnen (lang)</span><strong>65,-</strong></li>
+              <li><span>Ansatzfarbe</span><strong>45,-</strong></li>
+              <li><span>Balayage (ab)</span><strong>120,-</strong></li>
+              <li><span>Glossing/Toner</span><strong>25,-</strong></li>
+              <li><span>Intensivpflege (Add-on)</span><strong>15,-</strong></li>
+            </ul>
+            <p class="note">Hinweis: Das sind Platzhalter – kann ich nach deinen echten Preisen anpassen.</p>
+          </div>
+
+          <div class="card">
+            <h3 style="margin:0 0 10px;">Nails (Beispielpreise)</h3>
+            <ul class="price-list price-list--aim">
+              <li><span>Maniküre</span><strong>20,-</strong></li>
+              <li><span>Shellac (ab)</span><strong>35,-</strong></li>
+              <li><span>Neumodellage (Gel/Acryl, ab)</span><strong>55,-</strong></li>
+              <li><span>Auffüllen</span><strong>45,-</strong></li>
+              <li><span>Nail Art (ab)</span><strong>5,-</strong></li>
+              <li><span>Entfernen</span><strong>15,-</strong></li>
+            </ul>
+            <p class="note">Hinweis: Platzhalterpreise – gerne ersetzen.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ÜBER UNS -->
+    <section id="ueber-uns">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Über uns</h2>
+            <p class="sub">
+              EXCLUSIVE steht für saubere Technik, ruhige Atmosphäre und ein Ergebnis, das zu dir passt.
+              Wir nehmen uns Zeit für Beratung – besonders bei Farbe und Typveränderungen.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3 style="margin:0 0 8px;">Qualität & Präzision</h3>
+            <p style="margin:0;color:var(--muted);">
+              Klare Konturen, stimmige Proportionen und saubere Übergänge – wir arbeiten detailorientiert und konsequent.
+            </p>
+          </div>
+          <div class="card">
+            <h3 style="margin:0 0 8px;">Service, der bleibt</h3>
+            <p style="margin:0;color:var(--muted);">
+              Freundlich, professionell, ohne Hektik. Ziel ist, dass du dich wohlfühlst – vom ersten Gespräch bis zum Finish.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIE -->
+    <section id="galerie">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Galerie</h2>
+            <p class="sub">Einblicke in Looks, Details und Stil.</p>
+          </div>
+        </div>
+
+        <div class="gallery" aria-label="Bildergalerie">
+          <button class="g" type="button"
+            data-full="https://i.pinimg.com/736x/5a/07/98/5a07981ae6c5a60bc2645c9452fb2a4c.jpg"
+            aria-label="Bild 1 groß anzeigen">
+            <img src="https://i.pinimg.com/736x/5a/07/98/5a07981ae6c5a60bc2645c9452fb2a4c.jpg"
+                 alt="Friseur Look 1" loading="lazy" />
+          </button>
+
+          <button class="g" type="button"
+            data-full="https://i.pinimg.com/1200x/91/d6/03/91d6037c183ccc9644cdd59a70857524.jpg"
+            aria-label="Bild 2 groß anzeigen">
+            <img src="https://i.pinimg.com/1200x/91/d6/03/91d6037c183ccc9644cdd59a70857524.jpg"
+                 alt="Friseur Look 2" loading="lazy" />
+          </button>
+
+          <button class="g" type="button"
+            data-full="https://i.pinimg.com/736x/04/2e/3f/042e3f87cbcb0e688967d8ffb64f4947.jpg"
+            aria-label="Bild 3 groß anzeigen">
+            <img src="https://i.pinimg.com/736x/04/2e/3f/042e3f87cbcb0e688967d8ffb64f4947.jpg"
+                 alt="Friseur Look 3" loading="lazy" />
+          </button>
+
+          <button class="g" type="button"
+            data-full="https://i.pinimg.com/736x/e4/d1/fe/e4d1fe01d7b624e36e0dca41ce3b2f6c.jpg"
+            aria-label="Bild 4 groß anzeigen">
+            <img src="https://i.pinimg.com/736x/e4/d1/fe/e4d1fe01d7b624e36e0dca41ce3b2f6c.jpg"
+                 alt="Friseur Look 4" loading="lazy" />
+          </button>
+        </div>
+      </div>
+
+      <!-- Lightbox -->
+      <div class="lightbox" id="lightbox" aria-hidden="true">
+        <div class="lightbox-backdrop" data-close="true"></div>
+
+        <figure class="lightbox-dialog" role="dialog" aria-modal="true" aria-label="Bildansicht">
+          <button class="lightbox-close" type="button" aria-label="Schließen" data-close="true">×</button>
+
+          <img id="lightboxImg" alt="" />
+          <figcaption id="lightboxCaption" class="lightbox-caption"></figcaption>
+
+          <div class="lightbox-nav">
+            <button class="ghost" type="button" id="prevBtn" aria-label="Vorheriges Bild">←</button>
+            <button class="ghost" type="button" id="nextBtn" aria-label="Nächstes Bild">→</button>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- BEWERTUNGEN -->
+ <!-- BEWERTUNGEN -->
+<section id="bewertungen">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2>Bewertungen</h2>
+        <p class="sub">Auszüge (sinngemäß) aus den sichtbaren Rezensionen in deinen Screenshots.</p>
+      </div>
+    </div>
+
+    <div class="reviews-slider" aria-label="Bewertungen Slider">
+      <button class="slider-btn prev" type="button" aria-label="Vorherige Bewertungen">‹</button>
+
+      <div class="reviews-viewport">
+        <div class="reviews-track">
+          <div class="card review">
+            <div class="stars" aria-label="5 Sterne">★★★★★</div>
+            <p>Sehr guter Service – auch wenn am Samstag viel los war, wurde freundlich reagiert und gut beraten. Zusätzlich gab es hilfreiche Pflegetipps.</p>
+            <div class="who">— Bewertung (sinngemäß)</div>
+          </div>
+
+          <div class="card review">
+            <div class="stars" aria-label="5 Sterne">★★★★★</div>
+            <p>„Ab jetzt mein Lieblingsfriseur.“</p>
+            <div class="who">— Kurzreview</div>
+          </div>
+
+          <div class="card review">
+            <div class="stars" aria-label="5 Sterne">★★★★★</div>
+            <p>„Nette Leute.“ / „Die beste Frisur seit langem.“</p>
+            <div class="who">— Kurzreviews</div>
+          </div>
+
+          <div class="card review">
+            <div class="stars" aria-label="5 Sterne">★★★★★</div>
+            <p>Mo versteht was von seinem Handwerk, ich kann diesen Salon einfach nur empfehlen! Das beste was mir je passiert ist!</p>
+            <div class="who">— Tommaso</div>
+          </div>
+
+          <div class="card review">
+            <div class="stars" aria-label="3 von 5 Sternen">★★★<span class="empty">★★</span></div>
+            <p>Dame war sehr bemüht, Ergebnis gefällt mir aber nicht.</p>
+            <div class="who">— Anonym</div>
+          </div>
+
+          <div class="card review">
+            <div class="stars" aria-label="5 Sterne">★★★★★</div>
+            <p>Alles Perfekt ich mag diese Qenan und Rambo ist auch toll. Alexandra ist auch super, komme sicher wieder! Danke</p>
+            <div class="who">— Yuri</div>
+          </div>
+
+          <div class="card review">
+            <div class="stars" aria-label="5 Sterne">★★★★★</div>
+            <p>Super Service, sehr freundliches und nettes Personal</p>
+            <div class="who">— Anonym</div>
+          </div>
+
+          <div class="card review">
+            <div class="stars" aria-label="5 Sterne">★★★★★</div>
+            <p>Ab jetzt mein Lieblingsfriseur</p>
+            <div class="who">— Sisi</div>
+          </div>
+
+          <div class="card review">
+            <div class="stars" aria-label="5 Sterne">★★★★★</div>
+            <p>Nette Leute</p>
+            <div class="who">— Denny</div>
+          </div>
+        </div>
+      </div>
+
+      <button class="slider-btn next" type="button" aria-label="Nächste Bewertungen">›</button>
+    </div>
+  </div>
+</section>
+
+
+
+
+    <!-- TERMIN -->
+    <section id="buchen">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Termin anfragen</h2>
+            <p class="sub">Demo-Formular (ohne Backend). Für echte Buchung: per E-Mail/WhatsApp/Tool anbinden.</p>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <form id="bookingForm">
+              <div class="form-row">
+                <div>
+                  <label for="name">Name</label>
+                  <input id="name" name="name" autocomplete="name" required placeholder="Vor- und Nachname" />
+                </div>
+                <div>
+                  <label for="phone">Telefon</label>
+                  <input id="phone" name="phone" inputmode="tel" autocomplete="tel" required placeholder="+43 ..." />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div>
+                  <label for="category">Bereich</label>
+                  <select id="category" name="category" required>
+                    <option value="">Bitte auswählen…</option>
+                    <option>Herren</option>
+                    <option>Damen</option>
+                    <option>Nails</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="service">Leistung</label>
+                  <input id="service" name="service" required placeholder="z. B. Haarschnitt, Farbe, Shellac…" />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div>
+                  <label for="date">Wunschtermin</label>
+                  <input id="date" name="date" type="date" required />
+                </div>
+                <div>
+                  <label for="time">Uhrzeit</label>
+                  <input id="time" name="time" type="time" required />
+                </div>
+              </div>
+
+              <div>
+                <label for="note">Notiz (optional)</label>
+                <textarea id="note" name="note" placeholder="Wunschlook, Haarlänge, Nail-Design, Hinweise…"></textarea>
+              </div>
+
+              <div class="form-actions">
+                <button class="cta" type="submit">Anfrage senden</button>
+                <a class="ghost" href="tel:+4319410095">Lieber anrufen</a>
+              </div>
+
+              <p id="formMsg" style="margin:10px 0 0;color:var(--muted);font-size:13px;"></p>
+            </form>
+          </div>
+
+          <div class="card">
+            <h3 style="margin:0 0 8px;">Schnellkontakt</h3>
+            <p style="margin:0;color:var(--muted);">
+              Am schnellsten erreichst du uns telefonisch. Für Farbe/Highlights empfehlen wir vorab kurz zu besprechen,
+              was du dir vorstellst.
+            </p>
+
+            <div style="height:14px"></div>
+
+            <div class="card" style="padding:14px;border-radius:16px;background:rgba(255,255,255,.02);">
+              <strong style="display:block;">Telefon</strong>
+              <span style="color:var(--muted);font-size:13px;">
+                <a href="tel:+4319410095">01 9410095</a>
+              </span>
+            </div>
+
+            <br>
+            <!-- Instagram -->
+<div class="contact-social">
+  <a href="https://www.instagram.com/DEININSTAGRAMNAME"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Instagram öffnen">
+
+    <span class="contact-icon instagram">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M7 2C4.243 2 2 4.243 2 7v10c0 2.757 2.243 5 5 5h10c2.757 0 5-2.243 5-5V7c0-2.757-2.243-5-5-5H7zm10 2a3 3 0 013 3v10a3 3 0 01-3 3H7a3 3 0 01-3-3V7a3 3 0 013-3h10zm-5 3a5 5 0 100 10 5 5 0 000-10zm0 2a3 3 0 110 6 3 3 0 010-6zm5.25-.75a1.25 1.25 0 11-2.5 0 1.25 1.25 0 012.5 0z"/>
+      </svg>
+    </span>
+
+    <span class="social-label">Instagram</span>
+  </a>
+</div>
+
+
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KONTAKT -->
+    <section id="kontakt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Kontakt</h2>
+            <p class="sub">Adresse, Öffnungszeiten, Telefon – alles auf einen Blick.</p>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <ul class="contact-list" aria-label="Kontaktinfos">
+              <li><strong>Adresse</strong><span>Landstraßer Hauptstraße 114, 1030 Wien</span></li>
+              <li>
+              <strong>Telefon</strong>
+              <span><a class="contact-link" href="tel:+4319410095">01 9410095</a></span>
+              </li>
+              <li>
+              <strong>Öffnungszeiten</strong>
+              <span class="hours">
+               <span>Mo–Fr <span class="hours-time">09:00–19:00</span></span>
+               <span>Sa <span class="hours-time">09:00–14:00</span></span>
+               </span>
+              </li>
+
+            </ul>
+            <p class="note">Wenn du willst, kann ich hier auch E-Mail, Social Links und echte Öffnungszeiten eintragen.</p>
+          </div>
+
+          <div class="card" aria-label="Karten-Platzhalter">
+            <h3 style="margin:0 0 8px;">Anfahrt</h3>
+            <p style="margin:0 0 14px;color:var(--muted);">Optional: Google Maps einbinden (hier Platzhalter).</p>
+            <div class="map-embed" aria-label="Google Maps Karte">
+            <iframe
+             title="EXCLUSIVE Friseur-Salon – Landstraßer Hauptstraße 114, 1030 Wien"
+            src="https://www.google.com/maps?q=Landstra%C3%9Fer%20Hauptstra%C3%9Fe%20114%2C%201030%20Wien&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+            </iframe>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>© <span id="year"></span> EXCLUSIVE Friseur-Salon</div>
+      <div class="footer-links" aria-label="Rechtliches">
+        <a href="#datenschutz">Datenschutz</a>
+        <a href="#impressum">Impressum</a>
+        <a href="#start">Nach oben</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- DSGVO Seiten -->
+  <section id="datenschutz" style="padding:0 0 56px;">
+    <div class="container">
+      <div class="card">
+        <h2 style="margin:0 0 10px;">Datenschutz (Platzhalter)</h2>
+        <p style="margin:0;color:var(--muted);">
+          Diese Seite ist eine Demo. Für eine produktive Website: vollständige DSGVO-Datenschutzerklärung ergänzen,
+          Tracking nur mit Einwilligung, Kontaktformulare korrekt absichern.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="impressum" style="padding:0 0 70px;">
+    <div class="container">
+      <div class="card">
+        <h2 style="margin:0 0 10px;">Impressum (Platzhalter)</h2>
+        <p style="margin:0;color:var(--muted);">
+          EXCLUSIVE Friseur-Salon • Landstraßer Hauptstraße 114, 1030 Wien • Telefon: 01 9410095
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cookie Banner -->
+  <div class="cookie" id="cookieBanner" role="dialog" aria-live="polite" aria-label="Cookie Hinweis">
+    <div class="cookie-inner">
+      <p>Wir verwenden Cookies, um die Website nutzerfreundlich zu gestalten. Optionale Cookies nur mit deiner Einwilligung.</p>
+      <div class="cookie-actions">
+        <button class="ghost" id="cookieDecline" type="button">Ablehnen</button>
+        <button class="cta" id="cookieAccept" type="button">Akzeptieren</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Mobile Menü
+    const nav = document.getElementById('nav');
+    const menuBtn = document.getElementById('menuBtn');
+    menuBtn?.addEventListener('click', () => {
+      const expanded = nav.getAttribute('aria-expanded') === 'true';
+      nav.setAttribute('aria-expanded', String(!expanded));
+      menuBtn.setAttribute('aria-label', expanded ? 'Menü öffnen' : 'Menü schließen');
+    });
+
+    // Footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Demo: Terminanfrage (ohne Backend)
+    const form = document.getElementById('bookingForm');
+    const msg = document.getElementById('formMsg');
+    form?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      msg.textContent = "Danke! Deine Anfrage wurde (Demo) erfasst. Bitte rufe kurz an, um den Termin zu bestätigen: 01 9410095.";
+      form.reset();
+    });
+
+    // Cookie Banner
+    const banner = document.getElementById('cookieBanner');
+    const accept = document.getElementById('cookieAccept');
+    const decline = document.getElementById('cookieDecline');
+    const CONSENT_KEY = "cookie_consent_v1";
+
+    function showBannerIfNeeded(){
+      const saved = localStorage.getItem(CONSENT_KEY);
+      if (!saved) banner.style.display = "block";
+    }
+    accept?.addEventListener('click', () => {
+      localStorage.setItem(CONSENT_KEY, "accepted");
+      banner.style.display = "none";
+    });
+    decline?.addEventListener('click', () => {
+      localStorage.setItem(CONSENT_KEY, "declined");
+      banner.style.display = "none";
+    });
+    showBannerIfNeeded();
+
+    // --- Lightbox Galerie ---
+    const thumbs = Array.from(document.querySelectorAll(".gallery .g"));
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = document.getElementById("lightboxImg");
+    const lightboxCaption = document.getElementById("lightboxCaption");
+    const prevBtn = document.getElementById("prevBtn");
+    const nextBtn = document.getElementById("nextBtn");
+
+    let currentIndex = 0;
+
+    function openLightbox(index){
+      currentIndex = index;
+      const btn = thumbs[currentIndex];
+      const img = btn.querySelector("img");
+      const full = btn.getAttribute("data-full") || img.src;
+
+      lightboxImg.src = full;
+      lightboxImg.alt = img.alt || "";
+      lightboxCaption.textContent = img.alt || "";
+
+      lightbox.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeLightbox(){
+      lightbox.setAttribute("aria-hidden", "true");
+      document.body.style.overflow = "";
+      lightboxImg.src = "";
+    }
+
+    function showNext(step){
+      const next = (currentIndex + step + thumbs.length) % thumbs.length;
+      openLightbox(next);
+    }
+
+    thumbs.forEach((btn, i) => btn.addEventListener("click", () => openLightbox(i)));
+    prevBtn?.addEventListener("click", () => showNext(-1));
+    nextBtn?.addEventListener("click", () => showNext(1));
+
+    lightbox?.addEventListener("click", (e) => {
+      const target = e.target;
+      if (target && target.getAttribute && target.getAttribute("data-close") === "true") closeLightbox();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (!lightbox || lightbox.getAttribute("aria-hidden") === "true") return;
+      if (e.key === "Escape") closeLightbox();
+      if (e.key === "ArrowLeft") showNext(-1);
+      if (e.key === "ArrowRight") showNext(1);
+    });
+  </script>
+  <script>
+  const viewport = document.querySelector('.reviews-viewport');
+  const track = document.querySelector('.reviews-track');
+  const prev = document.querySelector('.slider-btn.prev');
+  const next = document.querySelector('.slider-btn.next');
+
+  function pageWidth(){
+    return viewport.clientWidth; // immer exakt 3 Karten breit
+  }
+
+  next.addEventListener('click', () => {
+    track.scrollBy({ left: pageWidth(), behavior: 'smooth' });
+  });
+
+  prev.addEventListener('click', () => {
+    track.scrollBy({ left: -pageWidth(), behavior: 'smooth' });
+  });
+</script>
+
+</body>
+</html>
